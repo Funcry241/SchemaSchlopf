@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "artifact": "schemaschlopf_musicxml31_observed_schema_profile_inventory",
+  "authority": "derived_from_exact_bound_xsd_bytes_not_independent_normative_source",
+  "bundle_id": "musicxml-3.1-v3.1-8bbe8e50606bf99317a86e9e1637618d6bdd1997",
+  "xsd_element_counts": {
+    "annotation": 570,
+    "attribute": 327,
+    "attributeGroup": 370,
+    "choice": 32,
+    "complexContent": 4,
+    "complexType": 206,
+    "documentation": 570,
+    "element": 447,
+    "enumeration": 604,
+    "extension": 81,
+    "group": 84,
+    "import": 2,
+    "maxInclusive": 11,
+    "minExclusive": 2,
+    "minInclusive": 13,
+    "minLength": 1,
+    "pattern": 10,
+    "restriction": 136,
+    "schema": 3,
+    "sequence": 111,
+    "simpleContent": 77,
+    "simpleType": 141,
+    "union": 5
+  },
+  "xsd_attribute_counts": {
+    "attributeFormDefault": 2,
+    "base": 217,
+    "block": 2,
+    "default": 16,
+    "elementFormDefault": 2,
+    "final": 2,
+    "fixed": 1,
+    "maxOccurs": 86,
+    "memberTypes": 5,
+    "minOccurs": 218,
+    "name": 1160,
+    "namespace": 2,
+    "ref": 400,
+    "schemaLocation": 2,
+    "targetNamespace": 2,
+    "type": 747,
+    "use": 52,
+    "value": 641,
+    "xml:lang": 1
+  },
+  "global_symbol_counts": {
+    "attribute": 10,
+    "attributeGroup": 45,
+    "element": 2,
+    "group": 24,
+    "type": 332
+  },
+  "qname_reference_count": 1371,
+  "qname_reference_by_attribute": {
+    "base": 217,
+    "memberTypes": 7,
+    "ref": 400,
+    "type": 747
+  },
+  "imports": [
+    {
+      "source": "musicxml.xsd",
+      "namespace": "http://www.w3.org/XML/1998/namespace",
+      "schema_location": "http://www.musicxml.org/xsd/xml.xsd",
+      "local_file": "xml.xsd"
+    },
+    {
+      "source": "musicxml.xsd",
+      "namespace": "http://www.w3.org/1999/xlink",
+      "schema_location": "http://www.musicxml.org/xsd/xlink.xsd",
+      "local_file": "xlink.xsd"
+    }
+  ],
+  "builtin_types": [
+    "ID",
+    "IDREF",
+    "NCName",
+    "NMTOKEN",
+    "anyURI",
+    "date",
+    "decimal",
+    "integer",
+    "language",
+    "nonNegativeInteger",
+    "positiveInteger",
+    "string",
+    "token"
+  ],
+  "builtin_reference_counts": {
+    "ID": 5,
+    "IDREF": 5,
+    "NCName": 1,
+    "NMTOKEN": 10,
+    "anyURI": 3,
+    "date": 1,
+    "decimal": 12,
+    "integer": 7,
+    "language": 1,
+    "nonNegativeInteger": 11,
+    "positiveInteger": 21,
+    "string": 98,
+    "token": 90
+  },
+  "patterns": [
+    "#[\\dA-F]{6}([\\dA-F][\\dA-F])?",
+    "[^,]+(, ?[^,]+)*",
+    "acc\\c+",
+    "coda\\c*",
+    "lyrics\\c+",
+    "pict\\c+",
+    "segno\\c*",
+    "[1-9][0-9]*(, ?[1-9][0-9]*)*",
+    "[^:Z]*",
+    "([ ]*)|([1-9][0-9]*(, ?[1-9][0-9]*)*)"
+  ]
+}

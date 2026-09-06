@@ -1,0 +1,46 @@
+SchemaSchlopf construction evidence
+===================================
+
+Target:
+  0.1.0-r024 GitPublicationBytePreservationClosure
+
+Bound base:
+  0.1.0-r023 GitPublicationRootPathBootstrap
+  sealed GreenBase export supplied by user on 2026-09-06
+  export manifest: 81/81 entries verified
+  managed source manifest: 79/79 entries verified
+  SOURCE_MANIFEST.sha256 file SHA-256:
+    7ec5b080001f315d11057a8998fea7b30e85f3984736f4f60c19a8c63abd064a
+  supplied assistant export SHA-256:
+    f9d7d074e2f92e65a5f46dfe9d37632f6cf922bb397be950839e4b6b160f75c3
+
+Demonstrated trigger inherited from r022 proof:
+  core.autocrlf=false -> 4/77 managed-source mismatches
+  core.autocrlf=true  -> 70/77 managed-source mismatches
+
+r024 intended changes:
+  ADD    root .gitattributes with repository-wide `* -text`
+  ADD    root LICENSE byte-identical to docs/LICENSE-MIT.txt
+  ADD    Git publication byte-preservation contract and fresh-clone proof
+  UPDATE Take contract / README / advisory memory / VERSION / BUILD_STATUS / PACKAGE_KIND
+  RESEAL SOURCE_MANIFEST.sha256
+
+Fresh-clone construction proof:
+  Git 2.47.3 disposable source repository from exact r024 target
+  core.autocrlf=false -> 0 managed-source mismatches
+  core.autocrlf=input -> 0 managed-source mismatches
+  core.autocrlf=true  -> 0 managed-source mismatches
+
+Explicitly unchanged:
+  all Rust source files
+  production validator semantics
+  Cargo.toml and Cargo.lock
+  all bound MusicXML 3.1 and 4.0 normative schema bytes
+  exact profile hashes and profile-selection semantics
+  persisted-byte validation semantics
+  repair / mutation / network / generic-XSD authority
+
+Assistant execution environment:
+  Rust toolchain unavailable here. Git byte-preservation is independently proven against the exact
+  target bytes. Rust gates must be executed by the installed r023 Take mechanism with:
+  run.cmd --take

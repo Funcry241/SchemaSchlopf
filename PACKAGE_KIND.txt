@@ -1,0 +1,6 @@
+SchemaSchlopf managed repository source
+revision=r024
+name=GitPublicationBytePreservationClosure
+base=r023-green
+kind=MANAGED_SOURCE
+notes=Repository-wide Git text normalization is disabled so fresh checkouts preserve the byte-bound managed source seal; root LICENSE mirrors the SchemaSchlopf MIT license. Validator authority remains inherited unchanged from r021.
