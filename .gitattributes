@@ -1,0 +1,3 @@
+# SchemaSchlopf source authority is byte-bound.
+# Keep tracked working-tree bytes unchanged by Git EOL normalization.
+* -text
